@@ -1,14 +1,11 @@
-# Whishlist Engineering
+# Wishlist Engineering
 
 > **活在未来，不是跳过现实。**
 >
-> A whishlist is a portfolio of possible futures. The system keeps those futures explicit,
+> A wishlist is a portfolio of possible futures. The system keeps those futures explicit,
 > governed, and moving until evidence says that one of them has become real.
 
-The spelling is intentional: **Whishlist Engineering** is the project name. Domain language
-still uses the ordinary words *wish* and *wishlist*.
-
-Whishlist Engineering explores an agent system above the Agent Engineering Stack: one that
+Wishlist Engineering explores an agent system above the Agent Engineering Stack: one that
 captures many human wishes, turns them into governed work, coordinates the right engineering
 layers, and closes each wish only when its required outcome is supported by evidence.
 
@@ -17,7 +14,7 @@ layers, and closes each wish only when its required outcome is supported by evid
 
 ## The dramatic claim
 
-Most software waits in the present for a command. A Whishlist system lives between the present
+Most software waits in the present for a command. A Wishlist system lives between the present
 and a set of desired futures. It remembers what has not happened yet, asks what those futures
 would actually require, and keeps reorganizing bounded work around the gap.
 
@@ -33,7 +30,7 @@ sentence stops being magical:
 The objective is not an omnipotent agent. It is a legible system that can hold multiple desired
 futures without confusing imagination, permission, execution, and proof.
 
-## Wish Engineering versus Whishlist Engineering
+## Wish Engineering versus Wishlist Engineering
 
 [Intent Engineering](https://github.com/HsiangNianian/intent-engineering), also nicknamed
 **Wish Engineering**, owns one transformation:
@@ -42,7 +39,7 @@ futures without confusing imagination, permission, execution, and proof.
 one human wish → one explicit, reviewable Intent Contract
 ```
 
-**Whishlist Engineering** owns the portfolio around many such contracts:
+**Wishlist Engineering** owns the portfolio around many such contracts:
 
 ```text
 many wishes → clarification → admission → prioritization → dispatch → evidence → new reality
@@ -52,13 +49,13 @@ Wish Engineering asks:
 
 > What does this wish actually commit the system to?
 
-Whishlist Engineering asks:
+Wishlist Engineering asks:
 
 > Which wishes exist, which may run now, and what evidence can move each one toward fulfillment?
 
 ## Place above the Agent Engineering Stack
 
-Whishlist Engineering is a portfolio-governance and coordination plane, not an eighth execution
+Wishlist Engineering is a portfolio-governance and coordination plane, not an eighth execution
 layer and not a monolithic replacement for the repositories below it.
 
 ```text
@@ -66,7 +63,7 @@ human wishes and changing circumstances
                   │
                   ▼
         ┌───────────────────────┐
-        │ Whishlist Engineering│
+        │ Wishlist Engineering │
         │ portfolio · policy   │
         │ lifecycle · evidence │
         └───────────┬───────────┘
@@ -82,7 +79,7 @@ human wishes and changing circumstances
                 outcome evidence or clarification
 ```
 
-| Repository | Owns | Whishlist boundary |
+| Repository | Owns | Wishlist boundary |
 | --- | --- | --- |
 | [Prompt Engineering](https://github.com/HsiangNianian/prompt-engineering) | Model-facing instructions | References prompt artifacts; does not tune wording. |
 | [Context Engineering](https://github.com/HsiangNianian/context-engineering) | Information assembly and provenance | Exposes portfolio facts; does not build model context. |
@@ -133,7 +130,7 @@ provider-neutral and operate without network access.
 
 ## Non-goals
 
-Whishlist Engineering is not intended to:
+Wishlist Engineering is not intended to:
 
 - turn a vague wish directly into a prompt;
 - infer human values or silently resolve material ambiguity;

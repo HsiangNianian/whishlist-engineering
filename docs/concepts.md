@@ -1,6 +1,6 @@
 # Concepts and vocabulary
 
-Whishlist Engineering separates a desired future from the machinery that may eventually produce
+Wishlist Engineering separates a desired future from the machinery that may eventually produce
 it. The separation prevents a raw request from becoming accidental authority.
 
 ## Core terms
@@ -16,7 +16,7 @@ The reviewed output of Intent Engineering: outcome, evidence requirements, const
 authority boundaries, and ambiguity policy for one wish. Only an approved version is eligible for
 dispatch.
 
-### Whishlist
+### Wishlist
 
 A versioned portfolio of wishes, their contracts, relationships, lifecycle states, and evidence.
 It preserves both active and unresolved futures rather than reducing them to a work queue.

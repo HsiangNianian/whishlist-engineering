@@ -1,6 +1,6 @@
 # Proposed integration architecture
 
-Whishlist Engineering should integrate the Agent Engineering Stack without absorbing it. Its core is
+Wishlist Engineering should integrate the Agent Engineering Stack without absorbing it. Its core is
 a deterministic portfolio state machine surrounded by explicit adapters.
 
 ```text
@@ -68,7 +68,7 @@ Input: a dispatch envelope and lower-layer execution request.
 
 Output: authorization decision, audit trail, run identity, and execution events.
 
-Invariant: Whishlist may request capabilities but cannot grant them.
+Invariant: Wishlist may request capabilities but cannot grant them.
 
 ### Loop Engineering
 
