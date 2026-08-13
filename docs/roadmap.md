@@ -3,6 +3,11 @@
 This roadmap advances from vocabulary to deterministic governance before adding agent runtime
 integration. Milestone names describe intended work, not shipped capability.
 
+Each milestone must leave three forms of evidence: an explanation for newcomers, an inspectable
+reference implementation for builders, and a reproducible experiment for researchers.
+
+A working demo without those connections is not sufficient.
+
 ## M0 — Vocabulary and contracts
 
 - Define lifecycle states, transition semantics, and invariants.

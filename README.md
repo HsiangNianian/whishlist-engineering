@@ -5,18 +5,61 @@
 > A wishlist is a portfolio of possible futures. The system keeps those futures explicit,
 > governed, and moving until evidence says that one of them has become real.
 
-Wishlist Engineering explores an agent system above the Agent Engineering Stack: one that
-captures many human wishes, turns them into governed work, coordinates the right engineering
-layers, and closes each wish only when its required outcome is supported by evidence.
+Wishlist Engineering explores an agent system above the Agent Engineering Stack. It captures many
+human wishes, turns them into governed work, and coordinates the right engineering layers.
+
+A wish closes only when its required outcome is supported by evidence.
+
+This is a research and learning repository for people exploring the future of Agent development.
+
+It connects approachable concepts, proposed contracts, governance constraints, and open questions
+before attempting to build the system they describe.
 
 > Status: **design proposal**. This repository currently defines vocabulary, boundaries, and a
 > research roadmap. It does not yet ship a package, scheduler, autonomous agent, or stack adapter.
 
+## Who this is for
+
+- **New Agent developers** can use the portfolio model to see how intent, execution, coordination,
+  adaptation, and evidence differ.
+- **Experienced builders** can examine integration boundaries before attempting a long-lived,
+  multi-goal Agent control plane.
+- **Frontier researchers** can challenge the lifecycle, governance invariants, and premise that an
+  Agent system can responsibly maintain multiple desired futures.
+
+You do not need to accept the dramatic claim to use the repository. The proposal is valuable only
+to the extent that its terms become understandable, testable, and open to refutation.
+
+## Choose a path
+
+### Learn
+
+Read [the dramatic claim](#the-dramatic-claim), compare Wish Engineering with Wishlist
+Engineering, and then use [Concepts and vocabulary](docs/concepts.md) to separate wishes,
+contracts, policies, dispatch plans, and evidence receipts.
+
+### Build — planned
+
+Use the [proposed contract surface](#proposed-contract-surface) and
+[integration architecture](docs/architecture.md) to review or contribute to M0.
+
+There is no runnable package yet. The first implementation must begin with deterministic offline
+contracts.
+
+### Research
+
+Choose a question from the [research roadmap](docs/roadmap.md#research-questions).
+
+State a falsifiable hypothesis, comparison policy, longitudinal fixture, evaluation method, and
+governance failure modes before proposing autonomous portfolio behavior.
+
 ## The dramatic claim
 
-Most software waits in the present for a command. A Wishlist system lives between the present
-and a set of desired futures. It remembers what has not happened yet, asks what those futures
-would actually require, and keeps reorganizing bounded work around the gap.
+Most software waits in the present for a command. A Wishlist system lives between the present and a
+set of desired futures.
+
+It remembers what has not happened yet, asks what those futures would require, and keeps
+reorganizing bounded work around the gap.
 
 That sounds like “make a wish and let the agents handle it.” The engineering begins where that
 sentence stops being magical:
@@ -150,6 +193,11 @@ Wishlist Engineering is not intended to:
 
 The first target is intentionally modest: define a deterministic, auditable portfolio model before
 connecting it to any model provider or agent runtime.
+
+The long-term goal is an executable research platform, not an autonomous-product claim.
+
+Each stage should teach the concept, expose a minimal reference implementation, and publish enough
+evidence for newcomers and researchers to reproduce or reject its conclusions.
 
 ## License
 

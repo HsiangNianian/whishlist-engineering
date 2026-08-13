@@ -3,6 +3,10 @@
 Wishlist Engineering separates a desired future from the machinery that may eventually produce
 it. The separation prevents a raw request from becoming accidental authority.
 
+This document is the beginner-facing vocabulary path. Each term should remain understandable
+without a specific Agent framework, while the proposed contracts make its consequences precise
+enough for advanced readers to test.
+
 ## Core terms
 
 ### Wish
@@ -73,3 +77,6 @@ Every state transition should be able to answer:
 6. What would invalidate it?
 
 If the system cannot answer those questions, it is tracking activity rather than governing futures.
+
+Future examples should pair every successful transition with a nearby counterexample. The purpose
+is to teach why a transition is valid, not merely demonstrate that a schema accepts it.
