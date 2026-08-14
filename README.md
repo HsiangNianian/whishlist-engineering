@@ -1,7 +1,5 @@
 # Wishlist Engineering
 
-> **活在未来，不是跳过现实。**
->
 > A wishlist is a portfolio of possible futures. The system keeps those futures explicit,
 > governed, and moving until evidence says that one of them has become real.
 
